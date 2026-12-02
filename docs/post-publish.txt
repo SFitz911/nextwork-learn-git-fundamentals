@@ -1,0 +1,21 @@
+$ bash post-publish.sh
+
+Auto-merging learning-log.md
+CONFLICT (content): Merge conflict in learning-log.md
+Automatic merge failed; fix conflicts and then commit the result.
+*   aa833af Merge update-goals and resolve the goals conflict
+|\  
+| * 6a728e9 Expand goals on branch
+* | 8484e04 Edit goals on main
+|/  
+* 78b5bf0 Add day 2 notes
+* b817ba1 Add learning log
+* ab350d7 NextWork learning project: Learn Git Fundamentals
+aa833af83cb2fd419896e21dd6607b63c69d1fc5	refs/heads/main
+6a728e908fdb66931038080b1e0281198a09de09	refs/heads/update-goals
+remote: 
+remote: Create a pull request for 'update-goals' on GitHub by visiting:        
+remote:      https://github.com/SFitz911/nextwork-learn-git-fundamentals/pull/new/update-goals        
+remote: 
+
+[exit code 0]
