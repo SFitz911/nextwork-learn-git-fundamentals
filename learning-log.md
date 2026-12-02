@@ -5,3 +5,6 @@
 
 ## Goals
 - Push my first repo to GitHub.
+
+## Day 2
+- Practised commits and branches.
