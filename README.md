@@ -5,7 +5,7 @@
 **Category:** Learning › Git & GitHub  
 **Status:** ✅ Completed
 
-**Proof:** [my write-up of this project on NextWork](https://nextwork.ai/build_a_rag_api_with_fastapi_sfitz9111/docs/8bf3bcb5-a70d-418a-9c76-251365f69028)
+**Proof:** Official NextWork write-up: [web](https://nextwork.ai/build_a_rag_api_with_fastapi_sfitz9111/docs/8bf3bcb5-a70d-418a-9c76-251365f69028) · [PDF](proof/learn-git-fundamentals.pdf)
 
 ## Overview
 
