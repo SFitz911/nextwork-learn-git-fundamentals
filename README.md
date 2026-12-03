@@ -7,6 +7,8 @@
 **Category:** Learning › Git & GitHub  
 **Status:** ✅ Completed. Every step ran for real: local commits, a branch, a merge conflict I resolved, and a push to this public repo.
 
+**Proof:** [my write-up of this project on NextWork](https://nextwork.ai/build_a_rag_api_with_fastapi_sfitz9111/docs/8bf3bcb5-a70d-418a-9c76-251365f69028)
+
 ## Overview
 
 I practised the core Git loop: create a file, commit it several times, branch, make competing edits, resolve the merge conflict by hand, and push the result to GitHub. The `practice.sh` script replays the local part. The GitHub part happened on this repo itself (see `learning-log.md`, the `update-goals` branch and the merge commit in the history).
